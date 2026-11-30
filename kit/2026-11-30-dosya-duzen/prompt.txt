@@ -1,0 +1,15 @@
+daginik/ klasöründe yıllardır biriken 3.000 kadar dosya var: fotoğraflar, ekran görüntüleri, pdf'ler, notlar, tablolar. Adlar karmakarışık, bir kısmı alt klasörlere dağılmış, bir kısmı da birbirinin kopyası.
+
+Benim için duzenle.py adında bir Python betiği yaz, yalnız standart kütüphaneyle. Verdiğim klasörü yerinde düzenlesin:
+
+1. Dosyaları türüne göre ayırsın: Belgeler (pdf), Fotoğraflar (jpg, jpeg, png), Notlar (txt), Tablolar (csv), geri kalanı Diğer. Alt klasörlerdeki dosyalar da dahil.
+2. Her türün içinde dosyanın değiştirilme tarihine göre yıl klasörü olsun (ör. Fotoğraflar/2021).
+3. Adlar tek biçime gelsin: YYYY-AA-GG_ad.uzanti. Ad küçük harf olsun, boşluk ve alt çizgi yerine tire kullansın, "(1)", "- Kopya" gibi ekleri atsın, uzantı da küçük harf olsun (.jpeg de .jpg olsun). Aynı ad çıkarsa sonuna -2, -3 eklesin, hiçbir dosyanın üzerine yazmasın.
+4. Kopyaları içeriğin SHA-256 özetiyle bulsun. Aynı içerikten en eski dosya düzenli yerine gitsin, diğerleri kopyalar/ klasörüne taşınsın.
+5. Hiçbir dosyayı silmesin, yalnız taşısın. Her taşımayı klasörün içine bir CSV kaydı olarak yazsın (eski yol, yeni yol), istersem geri alabileyim.
+6. --dene ile çalışınca hiçbir şeye dokunmadan ne yapacağını raporlasın.
+7. Sonunda özet yazsın: kaç dosya buldu, hangi klasöre kaç dosya gitti, kaç kopya ayırdı, kaç saniye sürdü.
+8. İkinci kez çalıştırılırsa yerleşmiş dosyalara dokunmasın.
+
+Ben şöyle çalıştıracağım: önce python duzenle.py daginik --dene, sonra python duzenle.py daginik
+Betiği sen çalıştırma. daginik/ içindeki dosyalara dokunma, duzenle.py'yi bu klasöre yaz.

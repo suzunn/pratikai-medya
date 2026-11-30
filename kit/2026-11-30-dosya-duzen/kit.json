@@ -1,0 +1,22 @@
+{
+ "baslik": "Dağınık klasörü düzenleyen betik: duzenle.py ve prompt",
+ "tarih": "2026-11-30",
+ "slug": "dosya-duzen",
+ "oz": "Claude Code'a yazdırdığım duzenle.py, bir klasördeki dosyaları türe ve yıla göre ayırıyor, adlarını tek biçime getiriyor, aynı içerikli kopyaları kopyalar/ k…",
+ "yayin_zamani": "2026-11-30T11:30:25+03:00",
+ "dosyalar": [
+  {
+   "ad": "README.md",
+   "boyut": 2679
+  },
+  {
+   "ad": "duzenle.py",
+   "boyut": 19044
+  },
+  {
+   "ad": "prompt.txt",
+   "boyut": 1729
+  }
+ ],
+ "surum": 1
+}
